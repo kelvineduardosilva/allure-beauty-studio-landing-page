@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Conheça a Allure Beauty Studio, um conceito de estúdio de beleza que reúne cabelo, unhas, sobrancelhas, cílios, estética facial e maquiagem em uma experiência completa de cuidado.">
+  <meta name="theme-color" content="#f8f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Allure Beauty Studio">
+  <meta property="og:title" content="Allure Beauty Studio | Beleza, Estética e Autocuidado">
+  <meta property="og:description" content="Cabelo, unhas, sobrancelhas, cílios, estética facial e maquiagem em uma experiência completa de cuidado.">
+  <meta property="og:image" content="./assets/images/hero/motion/allure-motion-04.webp">
+  <meta property="og:image:alt" content="Retrato com cabelo ondulado e luz quente, Allure Beauty Studio.">
+  <title>Allure Beauty Studio | Beleza, Estética e Autocuidado</title>
+  <link rel="icon" href="./assets/icons/favicon.png" type="image/png" sizes="64x64">
+  <link rel="preload" href="./assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="./assets/js/motion.js">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <script>
+    const root = document.documentElement;
+    if (location.protocol !== "file:") {
+      root.classList.add("is-app-loading");
+      setTimeout(() => root.classList.remove("is-app-loading"), 1800);
+    }
+    const restoring = ["reload", "back_forward"].includes(performance.getEntriesByType("navigation")[0]?.type);
+    const savedHero = restoring ? history.state?.allureCinema : undefined;
+    const showsCover = savedHero?.after === undefined && !(savedHero?.progress >= .078);
+    const startsAtHero = !location.hash || ["#inicio", "#principal"].includes(location.hash);
+    if (Element.prototype.animate && !document.hidden && startsAtHero && showsCover &&
+        matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      root.classList.add("is-hero-intro-pending");
+      setTimeout(() => root.classList.remove("is-hero-intro-pending"), 500);
+    }
+  </script>
+  <script defer src="./assets/js/hero-intro.js"></script>
+  <script defer src="./assets/js/vendor/gsap.min.js"></script>
+  <script defer src="./assets/js/vendor/scrolltrigger.min.js"></script>
+  <script defer src="./assets/js/vendor/lenis.min.js"></script>
+  <script type="module">
+    import { setupMotion } from "./assets/js/motion.js";
+    setupMotion();
+  </script>
+  <script type="module" src="./assets/js/main.js"></script>
+  <script defer src="./assets/js/section-motion.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4v15m-5-5 5 5 5-5"/></symbol>
+    <symbol id="icon-right" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+    <symbol id="icon-left" viewBox="0 0 24 24"><path d="M20 12H5m5-5-5 5 5 5"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></symbol>
+    <symbol id="icon-personal" viewBox="0 0 24 24"><path d="M12 21v-9m-5 9h10M5 9a7 7 0 0 1 14 0v1H5V9Z"/><path d="M8 10a4 4 0 0 1 8 0"/></symbol>
+    <symbol id="icon-arch" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10a7 7 0 0 1 14 0v11M9 21V10a3 3 0 0 1 6 0v11"/></symbol>
+    <symbol id="icon-together" viewBox="0 0 24 24"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/><path d="M12 3v3m0 12v3"/></symbol>
+    <!-- WhatsApp brand artwork, from the Meta Brand Resource Center. -->
+    <symbol id="icon-whatsapp" viewBox="0 0 360 362">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M307.546 52.5655C273.709 18.685 228.706 0.0171895 180.756 0C81.951 0 1.53846 80.404 1.50408 179.235C1.48689 210.829 9.74646 241.667 25.4319 268.844L0 361.736L95.0236 336.811C121.203 351.096 150.683 358.616 180.679 358.625H180.756C279.544 358.625 359.966 278.212 360 179.381C360.017 131.483 341.392 86.4547 307.546 52.5741V52.5655ZM180.756 328.354H180.696C153.966 328.346 127.744 321.16 104.865 307.589L99.4242 304.358L43.034 319.149L58.0834 264.168L54.5423 258.53C39.6304 234.809 31.749 207.391 31.7662 179.244C31.8006 97.1036 98.6334 30.2707 180.817 30.2707C220.61 30.2879 258.015 45.8015 286.145 73.9665C314.276 102.123 329.755 139.562 329.738 179.364C329.703 261.513 262.871 328.346 180.756 328.346V328.354ZM262.475 216.777C257.997 214.534 235.978 203.704 231.869 202.209C227.761 200.713 224.779 199.966 221.796 204.452C218.814 208.939 210.228 219.029 207.615 222.011C205.002 225.002 202.389 225.372 197.911 223.128C193.434 220.885 179.003 216.158 161.891 200.902C148.578 189.024 139.587 174.362 136.975 169.875C134.362 165.389 136.7 162.965 138.934 160.739C140.945 158.728 143.412 155.505 145.655 152.892C147.899 150.279 148.638 148.406 150.133 145.423C151.629 142.432 150.881 139.82 149.764 137.576C148.646 135.333 139.691 113.287 135.952 104.323C132.316 95.5909 128.621 96.777 125.879 96.6309C123.266 96.5019 120.284 96.4762 117.293 96.4762C114.302 96.4762 109.454 97.5935 105.346 102.08C101.238 106.566 89.6691 117.404 89.6691 139.441C89.6691 161.478 105.716 182.785 107.959 185.776C110.202 188.767 139.544 234.001 184.469 253.408C195.153 258.023 203.498 260.782 210.004 262.845C220.731 266.257 230.494 265.776 238.212 264.624C246.816 263.335 264.71 253.786 268.44 243.326C272.17 232.866 272.17 223.893 271.053 222.028C269.936 220.163 266.945 219.037 262.467 216.794L262.475 216.777Z" fill="#25D366"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#principal">Pular para o conteúdo</a>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="wordmark" href="#inicio" aria-label="Allure Beauty Studio, início">
+        <span class="wordmark-name">ALLURE</span><span class="wordmark-sub">BEAUTY STUDIO</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#espaco">Nosso espaço</a><a href="#especialistas">Especialistas</a><a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-header" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg><span class="header-book-full">Agende seu horário</span><span class="header-book-mobile">Agendar horário</span></a>
+        <button class="icon-button menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile" hidden data-menu><svg aria-hidden="true"><use href="#icon-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="principal">
+    <div class="hero-sequence">
+      <div class="hero-pin">
+    <section id="inicio" class="hero" aria-labelledby="titulo-inicio">
+      <picture class="hero-picture">
+        <source media="(max-width: 700px)" srcset="./assets/images/hero/motion/allure-motion-07.webp" width="941" height="1672">
+        <img src="./assets/images/hero/motion/allure-motion-04.webp" width="1672" height="941" fetchpriority="high" alt="">
+      </picture>
+      <template data-hero-film="desktop">
+        <div class="hero-film" aria-hidden="true">
+          <div class="film-sheet"></div><div class="film-sheet"></div>
+          <figure class="film-panel film-gaze"><img src="./assets/images/hero/motion/allure-motion-01.webp" width="1672" height="941" alt=""></figure>
+          <figure class="film-panel film-movement"><img src="./assets/images/hero/motion/allure-motion-02.webp" width="1672" height="941" alt=""></figure>
+          <figure class="film-panel film-movement"><img src="./assets/images/hero/motion/allure-motion-02.webp" width="1672" height="941" alt=""></figure>
+          <figure class="film-panel film-movement"><img src="./assets/images/hero/motion/allure-motion-02.webp" width="1672" height="941" alt=""></figure>
+          <figure class="film-panel film-care"><img src="./assets/images/hero/motion/allure-motion-03.webp" width="1672" height="941" alt=""></figure>
+        </div>
+      </template>
+      <template data-hero-film="mobile">
+        <div class="hero-film" aria-hidden="true">
+          <div class="film-sheet"></div><div class="film-sheet"></div>
+          <figure class="film-panel film-gaze"><img src="./assets/images/hero/motion/allure-motion-05.webp" width="941" height="1672" alt=""></figure>
+          <figure class="film-panel film-movement"><img src="./assets/images/hero/motion/allure-motion-06.webp" width="941" height="1672" alt=""></figure>
+          <figure class="film-panel film-movement"><img src="./assets/images/hero/motion/allure-motion-06.webp" width="941" height="1672" alt=""></figure>
+        </div>
+      </template>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>Allure Beauty Studio</p>
+          <h1 id="titulo-inicio"><span class="hero-line"><span>Sua beleza, em sua</span></span> <span class="hero-line"><em>melhor essência.</em></span></h1>
+          <p class="hero-description">Um espaço dedicado a realçar sua beleza, cuidar de você e transformar cada momento em uma experiência especial.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a>
+            <a class="button button-outline" href="#servicos">Conheça nossos serviços</a>
+          </div>
+        </div>
+        <a class="hero-scroll" href="#sobre"><span class="scroll-icon"><svg aria-hidden="true"><use href="#icon-down"/></svg></span>Explore o estúdio</a>
+      </div>
+    </section>
+      </div>
+    </div>
+
+    <section id="sobre" class="section about shell" aria-labelledby="titulo-sobre">
+      <figure class="about-photo image-mask" data-enter="photo">
+        <img src="./assets/images/studio/studio-recepcao.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Recepção com balcão de travertino, madeira clara e espelhos arqueados">
+      </figure>
+      <div class="about-copy">
+        <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Nossa essência</p>
+        <h2 id="titulo-sobre" data-enter="title">Mais do que beleza. <em>Uma experiência de cuidado.</em></h2>
+        <p data-enter="copy">Na Allure Beauty Studio, acreditamos que cuidar de si é uma forma de valorizar quem você é. Reunimos diferentes especialidades em um único espaço, oferecendo atendimento personalizado, conforto e atenção a cada detalhe.</p>
+        <p data-enter="copy">Da transformação dos cabelos aos pequenos detalhes que fazem toda a diferença, nosso propósito é proporcionar uma experiência de beleza completa, respeitando sua individualidade e realçando sua essência.</p>
+        <ul class="about-values" role="list" data-enter="action">
+          <li><svg aria-hidden="true"><use href="#icon-spark"/></svg>Atendimento personalizado</li>
+          <li><svg aria-hidden="true"><use href="#icon-spark"/></svg>Profissionais especializados</li>
+          <li><svg aria-hidden="true"><use href="#icon-spark"/></svg>Ambiente acolhedor</li>
+        </ul>
+        <a class="button button-outline section-booking" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a>
+      </div>
+    </section>
+
+    <section class="experience" aria-labelledby="titulo-experiencia">
+      <header class="shell experience-intro">
+        <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>The Allure Experience</p>
+        <h2 id="titulo-experiencia" data-enter="title">A beleza está <em>em cada detalhe.</em></h2>
+        <p data-enter="copy">Descubra uma nova maneira de cuidar de você, em uma experiência que une técnica, delicadeza e personalidade.</p>
+      </header>
+    </section>
+
+    <section id="servicos" class="section services shell" aria-labelledby="titulo-servicos">
+      <header class="split-heading">
+        <div><p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Nossas especialidades</p><h2 id="titulo-servicos" data-enter="title">Tudo o que você precisa para se sentir <em>ainda mais você.</em></h2></div>
+        <p data-enter="copy">Uma seleção completa de serviços de beleza, desenvolvidos para atender diferentes estilos, necessidades e momentos.</p>
+      </header>
+      <div class="services-grid">
+        <article class="service" id="servico-cabelo" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-cabelo.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Cabelo longo e ondulado com reflexos castanhos"></figure>
+          <h3>Cabelo e tratamentos capilares</h3><p>Cortes, coloração, finalização e tratamentos que valorizam sua personalidade e realçam a beleza dos seus cabelos.</p>
+          <a class="button button-service" href="#agendamento" data-book="Cabelo e tratamentos capilares" aria-label="Agendar serviço: cabelo e tratamentos capilares"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+        <article class="service" id="servico-manicure" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-unhas.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Mãos com unhas em tom rosé sobre tecido de cetim"></figure>
+          <h3>Manicure e pedicure</h3><p>Cuidado completo para suas unhas, com atenção aos detalhes, acabamento delicado e diferentes possibilidades de esmaltação.</p>
+          <a class="button button-service" href="#agendamento" data-book="Manicure e pedicure" aria-label="Agendar serviço: manicure e pedicure"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+        <article class="service" id="servico-estetica" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-estetica.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Mulher com a mão no rosto e olhos fechados"></figure>
+          <h3>Estética facial</h3><p>Cuidados personalizados para a pele, proporcionando uma experiência de beleza, conforto e bem-estar.</p>
+          <a class="button button-service" href="#agendamento" data-book="Estética facial" aria-label="Agendar serviço: estética facial"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+        <article class="service" id="servico-sobrancelhas" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-sobrancelhas.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Retrato em detalhe com sobrancelhas naturais e definidas"></figure>
+          <h3>Design de sobrancelhas</h3><p>Técnicas que valorizam seus traços naturais e proporcionam harmonia ao olhar.</p>
+          <a class="button button-service" href="#agendamento" data-book="Design de sobrancelhas" aria-label="Agendar serviço: design de sobrancelhas"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+        <article class="service" id="servico-cilios" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-cilios.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Olhos fechados com destaque para cílios alongados"></figure>
+          <h3>Extensão de cílios</h3><p>Realce seu olhar com técnicas que combinam delicadeza, personalidade e naturalidade.</p>
+          <a class="button button-service" href="#agendamento" data-book="Extensão de cílios" aria-label="Agendar serviço: extensão de cílios"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+        <article class="service" id="servico-maquiagem" data-enter="service">
+          <figure class="service-image image-mask"><img src="./assets/images/servicos/servico-maquiagem.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Maquiagem em tons quentes com olhos marcados e lábios rosados"></figure>
+          <h3>Maquiagem profissional</h3><p>Produções personalizadas para ocasiões especiais ou momentos em que você deseja destacar ainda mais sua beleza.</p>
+          <a class="button button-service" href="#agendamento" data-book="Maquiagem profissional" aria-label="Agendar serviço: maquiagem profissional"><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agendar serviço</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="espaco" class="section studio" aria-labelledby="titulo-espaco">
+      <div class="shell">
+        <header class="split-heading">
+          <div><p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Um espaço pensado para você</p><h2 id="titulo-espaco" data-enter="title">Sinta-se em casa. <em>Cuide-se como merece.</em></h2></div>
+          <p data-enter="copy">Cada detalhe do nosso espaço foi pensado para proporcionar conforto, tranquilidade e uma experiência especial, do primeiro atendimento ao último cuidado.</p>
+        </header>
+        <div class="studio-gallery" data-gallery>
+          <a class="gallery-item" data-enter="gallery" href="./assets/images/studio/studio-recepcao.webp" aria-label="Ampliar foto da recepção">
+            <figure><div class="gallery-image image-mask"><img src="./assets/images/studio/studio-recepcao.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Recepção iluminada com balcão de pedra curva e um arranjo de orquídeas"></div><figcaption data-enter="action">Recepção<span class="gallery-expand"><svg aria-hidden="true"><use href="#icon-expand"/></svg></span></figcaption></figure>
+          </a>
+          <a class="gallery-item" data-enter="gallery" data-enter-reverse href="./assets/images/studio/studio-cabelo.webp" aria-label="Ampliar foto do espaço de cabelo">
+            <figure><div class="gallery-image image-mask"><img src="./assets/images/studio/studio-cabelo.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Cadeiras creme diante de espelhos arqueados no espaço de cabelo"></div><figcaption data-enter="action">Espaço de cabelo<span class="gallery-expand"><svg aria-hidden="true"><use href="#icon-expand"/></svg></span></figcaption></figure>
+          </a>
+          <a class="gallery-item" data-enter="gallery" href="./assets/images/studio/studio-manicure.webp" aria-label="Ampliar foto do espaço de manicure">
+            <figure><div class="gallery-image image-mask"><img src="./assets/images/studio/studio-manicure.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Mesas de manicure e uma parede iluminada com esmaltes"></div><figcaption data-enter="action">Espaço de manicure<span class="gallery-expand"><svg aria-hidden="true"><use href="#icon-expand"/></svg></span></figcaption></figure>
+          </a>
+          <a class="gallery-item" data-enter="gallery" data-enter-reverse href="./assets/images/studio/studio-estetica.webp" aria-label="Ampliar foto da sala de estética">
+            <figure><div class="gallery-image image-mask"><img src="./assets/images/studio/studio-estetica.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Maca clara, iluminação indireta e prateleiras de madeira na sala de estética"></div><figcaption data-enter="action">Sala de estética<span class="gallery-expand"><svg aria-hidden="true"><use href="#icon-expand"/></svg></span></figcaption></figure>
+          </a>
+        </div>
+        <div class="section-booking-row" data-enter="action"><a class="button button-outline section-booking" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a></div>
+      </div>
+    </section>
+
+    <section id="especialistas" class="section team shell" aria-labelledby="titulo-equipe">
+      <div class="team-feature">
+        <div>
+          <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Quem cuida de você</p>
+          <h2 id="titulo-equipe" data-enter="title">Talento, dedicação e <em>amor pelo que fazemos.</em></h2>
+          <p data-enter="copy">Conheça as profissionais que unem técnica, sensibilidade e atenção aos detalhes para proporcionar uma experiência de beleza personalizada.</p>
+          <p class="editorial-note">Equipe ilustrativa do projeto demonstrativo.</p>
+        </div>
+        <figure class="team-photo image-mask" data-enter="photo" data-enter-reverse><img src="./assets/images/equipe/equipe.webp" width="1672" height="941" loading="lazy" decoding="async" alt="As três profissionais da equipe posam juntas na recepção"></figure>
+      </div>
+      <div class="profile-grid">
+        <article class="profile" data-enter="profile"><figure class="image-mask"><img src="./assets/images/equipe/profissional-01.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Retrato ilustrativo de Mariana Costa no espaço de cabelo"></figure><h3>Mariana Costa</h3><p class="profile-role">Especialista em cabelo</p><p>Dedicação à beleza capilar, com atenção à personalidade e às necessidades de cada cliente.</p></article>
+        <article class="profile" data-enter="profile"><figure class="image-mask"><img src="./assets/images/equipe/profissional-02.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Retrato ilustrativo de Camila Martins no espaço de manicure"></figure><h3>Camila Martins</h3><p class="profile-role">Especialista em unhas</p><p>Precisão, criatividade e cuidado em cada detalhe.</p></article>
+        <article class="profile" data-enter="profile"><figure class="image-mask"><img src="./assets/images/equipe/profissional-03.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Retrato ilustrativo de Isabela Almeida na sala de estética"></figure><h3>Isabela Almeida</h3><p class="profile-role">Especialista em estética</p><p>Atendimento personalizado, com foco no cuidado, conforto e bem-estar.</p></article>
+      </div>
+      <div class="section-booking-row" data-enter="action"><a class="button button-outline section-booking" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a></div>
+    </section>
+
+    <section class="section values" aria-labelledby="titulo-diferenciais">
+      <div class="shell values-layout">
+        <header><p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>O jeito Allure de cuidar</p><h2 id="titulo-diferenciais" data-enter="title">Porque você merece <em>mais do que um atendimento.</em></h2></header>
+        <ul class="values-list" role="list" data-values>
+          <li data-enter="detail"><svg aria-hidden="true"><use href="#icon-personal"/></svg><div><h3>Atendimento personalizado</h3><p>Cada atendimento respeita sua individualidade, seu estilo e suas necessidades.</p></div></li>
+          <li data-enter="detail"><svg aria-hidden="true"><use href="#icon-spark"/></svg><div><h3>Cuidado em cada detalhe</h3><p>Da recepção à finalização, cada etapa é pensada para proporcionar uma experiência especial.</p></div></li>
+          <li data-enter="detail"><svg aria-hidden="true"><use href="#icon-arch"/></svg><div><h3>Ambiente acolhedor</h3><p>Um espaço confortável e cuidadosamente preparado para seus momentos de autocuidado.</p></div></li>
+          <li data-enter="detail"><svg aria-hidden="true"><use href="#icon-together"/></svg><div><h3>Beleza em um único lugar</h3><p>Diferentes especialidades reunidas para oferecer praticidade e uma experiência completa.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section testimonials shell" aria-labelledby="titulo-depoimentos" data-testimonials>
+      <header><p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Experiências que inspiram</p><h2 id="titulo-depoimentos" data-enter="title">O carinho está <em>nos detalhes.</em></h2></header>
+      <div class="quotes" data-enter="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <div class="quote-slides" data-quotes>
+          <blockquote>Um ambiente lindo, acolhedor e pensado em cada detalhe. Uma experiência de cuidado do início ao fim.</blockquote>
+          <blockquote>Atendimento personalizado e uma atenção incrível aos pequenos detalhes.</blockquote>
+          <blockquote>Um espaço que reúne tudo o que preciso para os meus momentos de autocuidado.</blockquote>
+        </div>
+        <p class="editorial-note">Depoimentos fictícios para demonstração.</p>
+      </div>
+      <div class="carousel-controls" hidden data-carousel-controls data-enter="action">
+        <button class="icon-button" type="button" aria-label="Depoimento anterior" data-quote-step="-1"><svg aria-hidden="true"><use href="#icon-left"/></svg></button>
+        <div class="quote-dots" aria-label="Escolher depoimento">
+          <button type="button" aria-label="Depoimento 1" aria-pressed="true" data-quote="0"></button><button type="button" aria-label="Depoimento 2" aria-pressed="false" data-quote="1"></button><button type="button" aria-label="Depoimento 3" aria-pressed="false" data-quote="2"></button>
+        </div>
+        <button class="icon-button" type="button" aria-label="Próximo depoimento" data-quote-step="1"><svg aria-hidden="true"><use href="#icon-right"/></svg></button>
+      </div>
+    </section>
+
+    <section class="booking-banner" aria-labelledby="titulo-banner">
+      <img src="./assets/images/banners/banner-final.webp" width="1914" height="822" loading="lazy" decoding="async" alt="">
+      <div class="shell banner-inner">
+        <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Seu momento começa aqui</p>
+        <h2 id="titulo-banner" data-enter="title">Reserve um momento <em>para você.</em></h2>
+        <p data-enter="copy">Permita-se viver uma experiência de beleza, cuidado e bem-estar. Estamos esperando por você.</p>
+        <a class="button button-primary" data-enter="action" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact shell" aria-labelledby="titulo-contato">
+      <header>
+        <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Vamos conversar?</p>
+        <h2 id="titulo-contato" data-enter="title">Seu próximo momento <em>de beleza começa aqui.</em></h2>
+        <a class="button button-primary" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a>
+      </header>
+      <div class="contact-info" id="agendamento">
+        <div data-enter="detail"><h3>Localização</h3><p data-location>Ribeirão Preto, SP</p><p class="editorial-note" data-demo>Localização demonstrativa.</p><p data-address hidden></p></div>
+        <div data-enter="detail"><h3>Horários de atendimento</h3><ul class="contact-hours" role="list" data-hours><li>Segunda a sexta, 9h às 19h</li><li>Sábado, 9h às 16h</li></ul><p class="editorial-note" data-demo>Horários demonstrativos.</p></div>
+        <div class="contact-channels" data-enter="detail"><h3>Canais de contato</h3><p><a class="text-link" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp</a></p><p data-instagram>Instagram <span class="editorial-note">· perfil a configurar</span></p><p data-email hidden></p><p class="editorial-note" data-booking-note>Agendamento demonstrativo.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-brand" data-enter="footer"><a class="wordmark" href="#inicio" aria-label="Allure Beauty Studio, início"><span class="wordmark-name">ALLURE</span><span class="wordmark-sub">BEAUTY STUDIO</span></a><p>Beleza, estética e autocuidado em um espaço dedicado a você.</p></div>
+      <div class="footer-grid">
+        <section class="footer-location" aria-labelledby="titulo-localizacao">
+          <h2 id="titulo-localizacao" data-enter="footer">Onde estamos</h2>
+          <p data-enter="copy">Ribeirão Preto — SP</p>
+          <iframe class="footer-map" data-lenis-prevent src="https://maps.google.com/maps?q=Ribeir%C3%A3o%20Preto%2C%20SP%2C%20Brasil&amp;z=12&amp;output=embed" width="460" height="224" loading="lazy" referrerpolicy="no-referrer" title="Mapa de Ribeirão Preto, São Paulo, Brasil" allowfullscreen></iframe>
+          <a class="button button-footer" href="#agendamento" data-book><svg class="booking-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Agende seu horário</a>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ribeir%C3%A3o%20Preto%2C%20SP%2C%20Brasil" target="_blank" rel="noopener noreferrer">Abrir Ribeirão Preto no Google Maps</a>
+          <p class="footer-channel" data-instagram hidden></p>
+          <p class="footer-channel" data-email hidden></p>
+        </section>
+        <nav class="footer-explore" data-enter="footer" aria-label="Navegação no rodapé"><h2>Explore</h2><ul role="list"><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#espaco">Nosso espaço</a></li><li><a href="#especialistas">Especialistas</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+        <nav class="footer-specialties" data-enter="footer" aria-label="Especialidades no rodapé"><h2>Especialidades</h2><ul role="list"><li><a href="#servico-cabelo">Cabelo e tratamentos</a></li><li><a href="#servico-manicure">Manicure e pedicure</a></li><li><a href="#servico-estetica">Estética facial</a></li><li><a href="#servico-sobrancelhas">Design de sobrancelhas</a></li><li><a href="#servico-cilios">Extensão de cílios</a></li><li><a href="#servico-maquiagem">Maquiagem profissional</a></li></ul></nav>
+      </div>
+      <div class="footer-bottom"><p>© <span data-current-year>2026</span> <span data-business-name>Allure Beauty Studio</span>. Todos os direitos reservados.</p><a href="./privacidade.html">Política de Privacidade</a><p data-demo>Projeto demonstrativo</p><p data-credit>Desenvolvido por <span>Cypher Sistemas</span>.</p></div>
+    </div>
+  </footer>
+
+  <dialog class="menu-dialog" data-lenis-prevent id="menu-mobile" aria-labelledby="menu-titulo">
+    <div class="shell menu-inner">
+      <div class="menu-top"><p class="wordmark" aria-hidden="true"><span class="wordmark-name">ALLURE</span><span class="wordmark-sub">BEAUTY STUDIO</span></p><button class="icon-button" type="button" aria-label="Fechar menu" autofocus data-close><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+      <h2 class="sr-only" id="menu-titulo">Menu principal</h2>
+      <nav aria-label="Navegação mobile"><a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#espaco">Nosso espaço</a><a href="#especialistas">Especialistas</a><a href="#contato">Contato</a></nav>
+    </div>
+  </dialog>
+  <dialog class="dialog booking-dialog" data-lenis-prevent aria-labelledby="booking-title" aria-describedby="booking-description" data-booking-dialog>
+    <div class="dialog-inner">
+      <button class="icon-button dialog-close" type="button" aria-label="Fechar janela de agendamento" autofocus data-close><svg aria-hidden="true"><use href="#icon-close"/></svg></button>
+      <p class="eyebrow" data-enter="label"><span class="eyebrow-rule"></span>Allure Beauty Studio</p>
+      <h2 id="booking-title">Agendamento demonstrativo</h2>
+      <p id="booking-description">Este site é uma demonstração da Cypher Sistemas. O agendamento real estará disponível quando o WhatsApp do estúdio for configurado.</p>
+      <p class="booking-service" hidden data-booking-service></p>
+      <button class="button button-primary" type="button" data-close>Voltar ao site</button>
+    </div>
+  </dialog>
+  <dialog class="dialog lightbox" data-lenis-prevent aria-labelledby="gallery-title" data-lightbox>
+    <div class="lightbox-inner">
+      <div class="lightbox-top"><h2 id="gallery-title" class="sr-only">Galeria do estúdio</h2><button class="icon-button" type="button" aria-label="Fechar galeria" autofocus data-close><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+      <figure data-lightbox-image><img width="1448" height="1086" alt=""><figcaption data-gallery-caption aria-live="polite"></figcaption></figure>
+      <div class="lightbox-controls"><button class="icon-button" type="button" aria-label="Foto anterior" data-gallery-step="-1"><svg aria-hidden="true"><use href="#icon-left"/></svg></button><span data-gallery-count></span><button class="icon-button" type="button" aria-label="Próxima foto" data-gallery-step="1"><svg aria-hidden="true"><use href="#icon-right"/></svg></button></div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "project": "forma",
+  "url": "http://127.0.0.1:4386/",
+  "output": "..",
+  "fps": 30,
+  "headerSelector": "[data-header]",
+  "ready": ".hero-sequence.has-cinematic",
+  "fonts": [
+    ["Manrope", "normal"],
+    ["Cormorant Garamond", "normal"],
+    ["Cormorant Garamond", "italic"]
+  ],
+  "desktop": { "width": 1920, "height": 1080, "screenshotScale": 2, "videoScale": 1, "scrollSpeed": 735 },
+  "mobile": { "width": 390, "height": 844, "screenshotScale": 3, "videoScale": 2, "scrollSpeed": 570 },
+  "introOffset": 0,
+  "heroHold": 3,
+  "footerHold": 2.6,
+  "hold": 1.05,
+  "showcase": { "hold": 3, "fade": 0.6, "background": "#f2ebe4" },
+  "sections": [
+    { "name": "hero", "position": "start", "selector": "#inicio" },
+    { "name": "sobre", "selector": "#sobre" },
+    { "name": "experiencia", "selector": ".experience" },
+    { "name": "servicos", "selector": "#servicos", "mobile": { "selector": "#servico-cabelo", "offset": -28 } },
+    { "name": "espaco", "selector": "#espaco" },
+    { "name": "especialistas", "selector": "#especialistas" },
+    { "name": "diferenciais", "selector": ".values" },
+    { "name": "depoimentos", "selector": ".testimonials" },
+    { "name": "agendamento", "selector": ".booking-banner" },
+    { "name": "contato", "selector": "#contato" },
+    { "name": "rodape", "selector": "footer", "position": "end", "mobile": { "position": "section", "offset": 26 } }
+  ],
+  "tour": [
+    { "name": "menu", "position": "start", "device": "mobile", "hold": 0, "actions": [
+      { "selector": "[data-menu]", "hold": 1.5, "state": "#menu-mobile", "open": true },
+      { "selector": "#menu-mobile [data-close]", "hold": 0.55, "state": "#menu-mobile", "open": false }
+    ] },
+    { "name": "revelacao-do-hero", "triggerEnd": "allure-hero-scroll", "speed": 470, "hold": 0 },
+    { "name": "sobre", "selector": "#sobre", "hold": 1.25 },
+    { "name": "experiencia", "selector": ".experience", "hold": 0.6 },
+    { "name": "servicos", "selector": "#servicos", "hold": 1.15 },
+    { "name": "especialidades", "selector": "#servico-sobrancelhas", "device": "mobile", "hold": 1.0 },
+    { "name": "espaco", "selector": "#espaco", "hold": 1.1 },
+    { "name": "galeria", "selector": "[data-gallery] .gallery-item", "offset": -45, "hold": 0.75, "actions": [
+      { "selector": "[data-gallery] .gallery-item", "hold": 1.55, "state": "[data-lightbox]", "open": true, "text": "[data-gallery-count]", "equals": "1 / 4" },
+      { "selector": "[data-gallery-step='1']", "hold": 1.45, "state": "[data-lightbox]", "open": true, "text": "[data-gallery-count]", "equals": "2 / 4" },
+      { "selector": "[data-lightbox] [data-close]", "hold": 0.5, "state": "[data-lightbox]", "open": false }
+    ] },
+    { "name": "especialistas", "selector": "#especialistas", "hold": 1.1 },
+    { "name": "diferenciais", "selector": ".values", "hold": 1.05 },
+    { "name": "depoimentos", "selector": ".testimonials", "hold": 1.75 },
+    { "name": "carrossel", "selector": "[data-quotes]", "offset": -135, "hold": 0.55, "actions": [
+      { "selector": "[data-quote-step='1']", "hold": 2.1, "attribute": "[data-quote='1']", "name": "aria-pressed", "equals": "true" }
+    ] },
+    { "name": "agendamento", "selector": ".booking-banner", "hold": 1.1 },
+    { "name": "modal-de-agendamento", "selector": ".booking-banner [data-book]", "offset": -265, "hold": 0.4, "actions": [
+      { "selector": ".booking-banner [data-book]", "hold": 2.1, "state": "[data-booking-dialog]", "open": true },
+      { "selector": "[data-booking-dialog] .dialog-close", "hold": 0.55, "state": "[data-booking-dialog]", "open": false }
+    ] },
+    { "name": "contato", "selector": "#contato", "hold": 1.3 },
+    { "name": "rodape", "selector": "footer", "hold": 1.1 },
+    { "name": "fim", "position": "end" }
+  ]
+}
